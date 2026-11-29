@@ -106,13 +106,13 @@ footer = ""
 # ── Published stories: give them a url and they link out ────
 
 [[work]]
-title = "Resilience in Rebuild"
-description = "Multimedia project about Oakridge Mobile Home Park fire"
-url = "​​​​https://readymag.website/u4090748038/4928693/"
-image = ""
-date = "August 2024"
-category = "Multimedia"
-outlet = ""
+#title = "Resilience in Rebuild"
+#description = "Multimedia project about Oakridge Mobile Home Park fire"
+#url = "​​​​https://readymag.website/u4090748038/4928693/"
+#image = ""
+#date = "August 2024"
+#category = "Multimedia"
+#outlet = ""
 
 [[work]]
 title = "Luis Valdez talks persistent Chicano influence, ‘La Bamba’ Criterion Collection release"
