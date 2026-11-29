@@ -106,12 +106,21 @@ footer = ""
 # ── Published stories: give them a url and they link out ────
 
 [[work]]
+title = "Resilience in Rebuild"
+description = "Multimedia project about Oakridge Mobile Home Park fire"
+url = "​​https://readymag.website/u4090748038/4928693/8"
+image = ""
+date = "August 2024"
+category = "Multimedia"
+outlet = ""
+
+[[work]]
 title = "Luis Valdez talks persistent Chicano influence, ‘La Bamba’ Criterion Collection release"
 description = "Arts & Enterntainment Film Interview from The Daily Californian"
 url = "https://www.dailycal.org/archives/luis-valdez-talks-persistent-chicano-influence-la-bamba-criterion-collection-release/article_4a3aec04-e370-5e08-8a19-2bb97c79bd95.html"
 image = ""
 date = "September 2023"
-category = "Narrative"
+category = "Arts & Entertainment"
 outlet = ""
 
 [[work]]
@@ -120,7 +129,7 @@ description = "Arts & Enterntainment Music Review from The Daily Californian"
 url = "https://www.dailycal.org/archives/niall-horan-directs-introspective-episodic-tale-of-romance-in-the-show/article_aebc0f40-ea68-518d-9a37-a451f64232c1.html"
 image = ""
 date = "June 2023"
-category = "Narrative"
+category = "Arts & Entertainment"
 outlet = ""
 
 [[work]]
@@ -129,7 +138,7 @@ description = "Arts & Enterntainment Music Review from The Daily Californian"
 url = "https://www.dailycal.org/archives/olivia-rodrigo-is-out-for-blood-in-fanged-comeback-single-vampire/article_b1601ee2-7cb2-505d-a6f9-77c0fd8c06e3.html"
 image = ""
 date = "July 2023"
-category = "Narrative"
+category = "Arts & Entertainment"
 outlet = ""
 
 [[work]]
@@ -138,7 +147,7 @@ description = "Arts & Enterntainment Music Review from The Daily Californian"
 url = "https://www.dailycal.org/arts/music/album-reviews/what-happened-to-the-beach-ambitiously-stuns-in-eccentric-psychedelic-fun/article_7451edf4-cb73-11ee-a9cc-33f0db380988.html"
 image = "media/whathappened.png"
 date = "February 2024"
-category = "Narrative"
+category = "Arts & Entertainment"
 outlet = ""
 
 [[work]]
@@ -147,7 +156,7 @@ description = "Emery Unified District Board Candidates Story for Emeryville Toda
 url = "https://emeryvilletoday.com/2026/10/31/five-vie-for-three-seats-on-emery-unified-school-board/"
 image = "screenshots/schoolboard.png"
 date = "October 2026"
-category = "Story"
+category = "News"
 outlet = ""
 
 [[work]]
@@ -156,7 +165,7 @@ description = "Emery Unified High School Story for Emeryville Today"
 url = "https://emeryvilletoday.com/2026/11/09/emery-high-uses-app-to-limit-student-cellphone-use-it-has-been-the-single-most-significant-change-in-our-school/"
 image = "media/cellphone.png"
 date = "November 2026"
-category = "Story"
+category = "News"
 outlet = ""
 
 [[work]]
